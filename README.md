@@ -50,10 +50,11 @@
 **Styled QR codes and print-ready flyers that ask customers for Google reviews.** Brand colors, logo, any number of locations, and a scan check before anything gets printed.
 
 - 🤖 **Built for AI agents:** MCP server, Claude skill and Claude Code plugin.
-- 🖥️ Also a local web app with live preview and a CLI.
+- 🖥️ [Free web app](https://qrsena.arepabytes.tech/en/) with live preview, no sign-up. Also runs locally and as a CLI.
 - 🐍 Built with Python · MIT license.
 
 <p align="center">
+  <a href="https://qrsena.arepabytes.tech/en/"><img src="https://img.shields.io/badge/Try_it-Online-F2B32C?style=for-the-badge&logo=googlechrome&logoColor=171B20&labelColor=171B20" alt="Try it online" /></a>
   <a href="https://github.com/conantkd/qrsena"><img src="https://img.shields.io/badge/Repository-QRseña-F2B32C?style=for-the-badge&logo=github&logoColor=171B20&labelColor=171B20" alt="Repository" /></a>
   <a href="https://github.com/conantkd/qrsena/releases/latest"><img src="https://img.shields.io/badge/Claude-Skill-D97830?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=171B20" alt="Claude skill" /></a>
   <a href="https://github.com/conantkd/qrsena#3-mcp-server-for-ai-agents"><img src="https://img.shields.io/badge/MCP-Server-D97830?style=for-the-badge&logo=modelcontextprotocol&logoColor=white&labelColor=171B20" alt="MCP server" /></a>
